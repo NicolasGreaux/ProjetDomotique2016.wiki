@@ -21,8 +21,10 @@ Les capteurs et écrans que nous avons testés sont:
 - Adapteur micro SD pour Arduino
 - Carte WeMos D1
 
-Parmi tous ces capteurs, les plus interessants sont:
--Le capteur de Co2 Misir qui consomme moins de 10mA en fonctionnement
+Parmi tous ces modules, les plus interessants sont:
+
+- Le capteur de Co2 Misir qui consomme moins de 10mA en fonctionnement.
+- La carte WeMos qui permet de datalogger.
 
 
 Ce projet a été réalisé par Nicolas GREAUX, Robin JAUFFRET et Bastien REYNIER.
