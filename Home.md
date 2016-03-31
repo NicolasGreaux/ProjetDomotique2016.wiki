@@ -1,7 +1,7 @@
 Bienvenue dans le projet domotique
 Ce projet a été réalisé dans le cadre de la licence professionnelle AII.
 
-Le but de ce projet a été de réaliser un arrosage automatique a l'aide de capteurs et d'une pompe un système détectant automatiquement l'humidité de la terre et d'actionner la pompe pour verser de l'eau si la terre est trop sèche. Nous avons également pour objectif d'accompagner cet arrosage automatique de multiple capteurs de qualité d'air, de Co2, etc...
+Le but de ce projet a été de réaliser un arrosage automatique à l'aide de capteurs et d'une pompe un système détectant automatiquement l'humidité de la terre pour d'actionner la pompe et verser de l'eau si la terre est trop sèche. Nous avons également pour objectif d'accompagner cet arrosage automatique de multiple capteurs de qualité d'air, de Co2, etc...
 Nous avons aussi a disposition des écran LCD afin d'afficher
 
 On a également du récolter ces information et les stocker a l'aide d'un datalogger dans une carte mémoire ou sur un serveur distant.
