@@ -9,15 +9,18 @@ On a également du récolter ces information et les stocker a l'aide d'un datalo
 La première étape a été de tester tous les capteurs afin de choisir les meilleurs pour notre projet. On a ensuite regardé de plus près quels sont les possibilités pour stocké les données obtenues a l'aide des capteurs.
 Nous avons décidé d'utiliser Thingspeak ainsi qu'une carte WeMos D1 qui est équipée d'un module ESP8266 pour communiquer en WiFi.
 
-Les capteurs et écrans que nous avons testés sont:
+Les capteurs, écrans et autre que nous avons testés sont:
+   - Ecran
 - Ecran LCD 2 lignes 16 colonnes
 - Ecran LCD Adafruit 128x64
 - Bandeau de LEDs
+   - Capteurs
 - Capteur de Co2 Misir
 - Capteur d'humidité de sol
 - Capteur de poussiere optique
 - Capteur de qualité d'air MICS-VZ-89
 - Capteur de Co2 OGM220
+   - Cartes
 - Adapteur micro SD pour Arduino
 - Carte WeMos D1
 
