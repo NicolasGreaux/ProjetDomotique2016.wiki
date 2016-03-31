@@ -10,3 +10,5 @@ Cet afficheurs est un écran de résolution 128x64 donc il permet d'y écrire be
 
 - Bandeau de LEDs:
 Ce bandeau de LEDs est composé de plus de 50 LEDs dont on peut choisir la couleur. Chacune des LEDs peux avoir une luminosité importante. Ce bandeau peut être utilisé pour prévenir de la quantité de Co2 avec des LEDs qui partent du vert vers le rouge en passant par le orange lorsque la quantité de Co2 monte.
+
+[Retour a la page principale](https://github.com/NicolasGreaux/ProjetDomotique2016/wiki)
