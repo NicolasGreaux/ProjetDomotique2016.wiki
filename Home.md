@@ -25,4 +25,4 @@ Parmi tous ces capteurs, les plus interessants sont:
 -Le capteur de Co2 Misir qui consomme moins de 10mA en fonctionnement
 
 
-Ce projet a été réalisé par Robin JAUFFRET, Nicolas GREAUX et Bastien REYNIER.
+Ce projet a été réalisé par Nicolas GREAUX, Robin JAUFFRET et Bastien REYNIER.
