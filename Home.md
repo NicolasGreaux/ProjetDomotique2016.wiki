@@ -14,15 +14,18 @@ Les capteurs, écrans et autre que nous avons testés sont:
 - Ecran LCD 2 lignes 16 colonnes
 - Ecran LCD Adafruit 128x64
 - Bandeau de LEDs
+
    - [Capteurs](https://github.com/NicolasGreaux/ProjetDomotique2016/wiki/Capteurs)
 - Capteur de Co2 Misir
-- Capteur d'humidité de sol
-- Capteur de poussiere optique
-- Capteur de qualité d'air MICS-VZ-89
 - Capteur de Co2 OGM220
+- Capteur de qualité d'air MICS-VZ-89
+- Capteur de poussiere optique
+- Capteur d'humidité de sol
+
    - [Cartes](https://github.com/NicolasGreaux/ProjetDomotique2016/wiki/Cartes)
-- Adapteur micro SD pour Arduino
+- Carte Arduino UNO
 - Carte WeMos D1
+- Adapteur micro SD pour Arduino
 
 Parmi tous ces modules, les plus interessants sont:
 
