@@ -10,7 +10,7 @@ La première étape a été de tester tous les capteurs afin de choisir les meil
 Nous avons décidé d'utiliser Thingspeak ainsi qu'une carte WeMos D1 qui est équipée d'un module ESP8266 pour communiquer en WiFi.
 
 Les capteurs, écrans et autre que nous avons testés sont:
-   - [Ecran](https://github.com/NicolasGreaux/ProjetDomotique2016/wiki/Ecran)
+   - [Afficheurs](https://github.com/NicolasGreaux/ProjetDomotique2016/wiki/Afficheurs)
 - Ecran LCD 2 lignes 16 colonnes
 - Ecran LCD Adafruit 128x64
 - Bandeau de LEDs
