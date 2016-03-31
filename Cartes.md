@@ -7,5 +7,5 @@ Cette carte permet, quand elle est branché sur une arduino ou équivalents, de 
 - Carte WeMos D1:
 Cette carte est une carte possédant des entrée sortie ainsi qu'un module ESP8266 ce qui permet la communication WiFi et donc la possibilité de communiquer sur internet. Nous avons décidé d'utiliser cette carte afin d'effectuer la tâche de datalogger a l'aide du site Thingspeak.
 
- - Carte Arduino UNO:
+- Carte Arduino UNO:
 Cette carte est une carte programmable classique avec de multiple entrée sortie. On a utilisé cette carte pour tester la plupart des autres composants.
